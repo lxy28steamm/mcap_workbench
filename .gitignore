@@ -1,0 +1,14 @@
+node_modules/
+.venv*/
+__pycache__/
+.next/
+.vite/
+.wrangler/
+web_data/
+incoming/
+*.mcap
+*.log
+*.tsbuildinfo
+.env*
+.DS_Store
+._*

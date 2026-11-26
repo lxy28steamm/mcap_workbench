@@ -1,0 +1,9 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+python-multipart>=0.0.20,<1
+mcap>=1.3,<2
+numpy>=1.26,<3
+protobuf>=5,<8
+pyarrow>=20,<26
+zstandard>=0.23,<1
+lz4>=4.3,<5

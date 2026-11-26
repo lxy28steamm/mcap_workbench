@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ego_depth_uint16_le_v1": {
+      "width": 1280,
+      "height": 800,
+      "confidence": "medium",
+      "description": "Ego depth uint16 little-endian matrix profile"
+    }
+  }
+}
